@@ -1,0 +1,20 @@
+{
+  "name": "live_joyride",
+  "version": "0.1.0",
+  "description": "Guided tour component for Phoenix LiveView",
+  "main": "js/index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/notactuallytreyanastasio/live_joyride"
+  },
+  "keywords": [
+    "phoenix",
+    "liveview",
+    "tour",
+    "joyride",
+    "guided-tour",
+    "onboarding"
+  ],
+  "author": "Trey Anastasio",
+  "license": "MIT"
+}
