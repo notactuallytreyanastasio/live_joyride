@@ -40,7 +40,7 @@ defmodule LiveJoyride.MixProject do
       links: %{
         "GitHub" => @source_url
       },
-      files: ~w(lib priv assets .formatter.exs mix.exs README.md LICENSE)
+      files: ~w(lib assets .formatter.exs mix.exs README.md LICENSE)
     ]
   end
 
